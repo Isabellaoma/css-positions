@@ -1,0 +1,64 @@
+*{
+   margin: 0;
+   padding: 0;
+}
+.container{
+width: 250px;
+height: 200px;
+}
+.value-1{
+    background-color: black;
+    position: static;
+}
+.value-2{
+    background-color: blue;
+    /* position: fixed; */
+    
+}
+.value-3{
+    background-color: blueviolet;
+    position: sticky;
+    top: 0;
+   
+}
+.value-4{
+    background-color: crimson;
+    position: relative; 
+}
+.value-5{
+    background-color: brown;
+}
+.box{
+    width: 80px;
+    height: 50px;
+    background-color:yellow;
+    position: absolute;
+    bottom: 0px;
+    right: 0;
+}
+/* stacking content */
+.stacking-context{
+width: 100%;
+height: 700px;
+background-color: red;
+margin-top:270px;
+position: relative;
+}
+.absolute{
+   position: absolute;
+}
+.stack-1{
+    background-color: blue;
+  z-index: 3;  
+}
+.stack-2{
+background-color: royalblue;
+ top: 50px; 
+ left: 50px;
+/* z-index: 2; */
+}
+.stack-3{
+    background-color: skyblue;
+     top: 100px;
+     left: 100px;
+}
